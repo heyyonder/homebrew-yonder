@@ -3,7 +3,7 @@
 Install Yonder, the voice front end for Claude Code:
 
 ```sh
-brew install --cask vladartym/yonder/yonder
+brew install --cask heyyonder/yonder/yonder
 ```
 
 Yonder updates itself after the install.
